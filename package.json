@@ -1,0 +1,18 @@
+{
+  "name": "young-planner-site",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "build": "node scripts/build-policy-evidence.mjs && node scripts/build-pages.mjs && node scripts/build-pdf-vendor.mjs",
+    "check": "node scripts/check-pages.mjs && node --check dist/goal-value.js && node --check dist/app.js && node --check dist/advanced.js && node --check dist/report-pdf.js && node --check dist/team-simulations-core.js && node --check dist/team-simulations.js && node --check dist/goal-monte-carlo-worker.js && node scripts/check-goal-value.mjs && node scripts/check-scenarios.mjs && node scripts/check-pdf.mjs && node scripts/check-market.mjs && node scripts/check-policy.mjs && node scripts/check-policy-evidence.mjs && node scripts/check-team-simulations.mjs && node scripts/check-auxiliary-inputs.mjs && node scripts/check-worker.mjs",
+    "deploy": "npm run build && wrangler deploy",
+    "preview": "npm run build && wrangler dev"
+  },
+  "dependencies": {
+    "pdfmake": "0.2.23"
+  },
+  "devDependencies": {
+    "wrangler": "^4.161.0"
+  }
+}

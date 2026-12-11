@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-27T07:13:21.016778+00:00",
+  "source": "Yahoo Finance 공개 차트 API의 월별 조정 종가; 원화 표시, 분배금·수정가격의 정확성은 원자료에 의존",
+  "sourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/",
+  "currency": "KRW",
+  "assets": [
+    {
+      "ticker": "069500.KS",
+      "name": "KODEX 200",
+      "class": "국내 주식",
+      "equity": true
+    },
+    {
+      "ticker": "379800.KS",
+      "name": "KODEX 미국S&P500",
+      "class": "해외 주식(원화)",
+      "equity": true
+    },
+    {
+      "ticker": "114260.KS",
+      "name": "KODEX 국고채3년",
+      "class": "국내 채권",
+      "equity": false
+    },
+    {
+      "ticker": "411060.KS",
+      "name": "ACE KRX금현물",
+      "class": "금",
+      "equity": false
+    }
+  ],
+  "sample": {
+    "first": "2022-02",
+    "last": "2026-09",
+    "months": 56,
+    "sha256": "1612e7bbf0d716372bfeb01c95387b8c595207c02bc4843976a30de4f9607dbc"
+  },
+  "assumptions": {
+    "transactionCostRate": 0.001,
+    "taxRate": 0,
+    "rebalanceMonths": 3,
+    "trainingMonths": 36,
+    "bandThreshold": 0.05,
+    "riskFreeRate": 0,
+    "dividendAndTaxCaveat": "가격 자료의 조정 방식과 계좌별 과세는 별도 확인 필요"
+  },
+  "expectedAnnualReturns": {
+    "069500.KS": 0.29264,
+    "379800.KS": 0.17029,
+    "114260.KS": 0.0161,
+    "411060.KS": 0.21677
+  },
+  "annualCovariance": [
+    [
+      0.11522599,
+      0.01895549,
+      0.00193799,
+      0.00632752
+    ],
+    [
+      0.01895549,
+      0.02600522,
+      0.00040802,
+      0.00117221
+    ],
+    [
+      0.00193799,
+      0.00040802,
+      0.01001898,
+      -0.00056461
+    ],
+    [
+      0.00632752,
+      0.00117221,
+      -0.00056461,
+      0.04779542
+    ]
+  ],
+  "weights": {
+    "동일가중": {
+      "069500.KS": 0.25,
+      "379800.KS": 0.25,
+      "114260.KS": 0.25,
+      "411060.KS": 0.25
+    },
+    "주식 60·채권 40": {
+      "069500.KS": 0.3,
+      "379800.KS": 0.3,
+      "114260.KS": 0.4,
+      "411060.KS": 0.0
+    },
+    "분산 기준": {
+      "069500.KS": 0.15,
+      "379800.KS": 0.15,
+      "114260.KS": 0.5,
+      "411060.KS": 0.2
+    },
+    "MVO·Ledoit-Wolf": {
+      "069500.KS": 0.40444,
+      "379800.KS": 0.100285,
+      "114260.KS": 0.0,
+      "411060.KS": 0.495274
+    },
+    "위험균형": {
+      "069500.KS": 0.10903,
+      "379800.KS": 0.240412,
+      "114260.KS": 0.448283,
+      "411060.KS": 0.202274
+    },
+    "HRP": {
+      "069500.KS": 0.00424,
+      "379800.KS": 0.026999,
+      "114260.KS": 0.953005,
+      "411060.KS": 0.015755
+    },
+    "Black-Litterman": {
+      "069500.KS": 0.143171,
+      "379800.KS": 0.646545,
+      "114260.KS": 0.100013,
+      "411060.KS": 0.110271
+    }
+  },
+  "regime": {
+    "current": "변동성 높음",
+    "observations": 56,
+    "highVolStateShare": 0.232
+  },
+  "riskClassifier": {
+    "kind": "규칙 라벨 학습 실험",
+    "features": [
+      "목표기간",
+      "손실감내",
+      "비상자금",
+      "소득안정"
+    ],
+    "classes": [
+      "안정",
+      "중립",
+      "적극"
+    ],
+    "holdoutAccuracy": 1.0,
+    "trainingRows": 468,
+    "coefficients": [
+      [
+        -2.70020599,
+        -2.72343755,
+        -2.73505628,
+        -2.70003447
+      ],
+      [
+        0.46153091,
+        0.39585392,
+        0.42410744,
+        0.4357793
+      ],
+      [
+        2.23867508,
+        2.32758363,
+        2.31094885,
+        2.26425517
+      ]
+    ],
+    "intercepts": [
+      21.43145864,
+      1.16437373,
+      -22.59583237
+    ],
+    "limitation": "설문 조합에 규칙으로 붙인 라벨을 학습한 결과이며 실제 고객 위험성향을 검증한 모델이 아닙니다."
+  },
+  "walkForward": {
+    "firstTest": "2025-02",
+    "lastTest": "2026-09",
+    "results": {
+      "동일가중": {
+        "cagr": 0.3201,
+        "volatility": 0.1939,
+        "mdd": -0.1101,
+        "sharpe": 1.651,
+        "sortino": 3.333,
+        "endingMultiple": 1.5885,
+        "turnover": 0.605
+      },
+      "주식 60·채권 40": {
+        "cagr": 0.307,
+        "volatility": 0.1978,
+        "mdd": -0.104,
+        "sharpe": 1.552,
+        "sortino": 3.172,
+        "endingMultiple": 1.5623,
+        "turnover": 0.517
+      },
+      "분산 기준": {
+        "cagr": 0.1985,
+        "volatility": 0.1277,
+        "mdd": -0.0738,
+        "sharpe": 1.554,
+        "sortino": 3.089,
+        "endingMultiple": 1.3522,
+        "turnover": 0.532
+      },
+      "MVO·Ledoit-Wolf": {
+        "cagr": 0.2681,
+        "volatility": 0.2618,
+        "mdd": -0.1641,
+        "sharpe": 1.024,
+        "sortino": 2.088,
+        "endingMultiple": 1.4856,
+        "turnover": 1.069
+      },
+      "위험균형": {
+        "cagr": 0.2263,
+        "volatility": 0.1399,
+        "mdd": -0.0786,
+        "sharpe": 1.617,
+        "sortino": 3.392,
+        "endingMultiple": 1.4049,
+        "turnover": 0.751
+      },
+      "HRP": {
+        "cagr": 0.0267,
+        "volatility": 0.0224,
+        "mdd": -0.0149,
+        "sharpe": 1.189,
+        "sortino": 1.903,
+        "endingMultiple": 1.0448,
+        "turnover": 0.256
+      },
+      "Black-Litterman": {
+        "cagr": 0.2713,
+        "volatility": 0.2056,
+        "mdd": -0.136,
+        "sharpe": 1.32,
+        "sortino": 2.608,
+        "endingMultiple": 1.4919,
+        "turnover": 1.462
+      },
+      "HRP+HMM": {
+        "cagr": 0.0254,
+        "volatility": 0.0219,
+        "mdd": -0.0152,
+        "sharpe": 1.162,
+        "sortino": 1.852,
+        "endingMultiple": 1.0427,
+        "turnover": 0.263
+      },
+      "HRP 연간": {
+        "cagr": 0.0467,
+        "volatility": 0.0285,
+        "mdd": -0.0149,
+        "sharpe": 1.64,
+        "sortino": 3.669,
+        "endingMultiple": 1.0791,
+        "turnover": 0.258
+      },
+      "HRP 5% 밴드": {
+        "cagr": 0.0297,
+        "volatility": 0.026,
+        "mdd": -0.0166,
+        "sharpe": 1.141,
+        "sortino": 1.851,
+        "endingMultiple": 1.05,
+        "turnover": 0.19
+      }
+    },
+    "sensitivity": [
+      {
+        "label": "거래비용 없음",
+        "transactionCostRate": 0,
+        "annualDragRate": 0,
+        "hrpCagr": 0.0268,
+        "benchmarkCagr": 0.3073
+      },
+      {
+        "label": "기준: 거래비용 0.1%",
+        "transactionCostRate": 0.001,
+        "annualDragRate": 0,
+        "hrpCagr": 0.0267,
+        "benchmarkCagr": 0.307
+      },
+      {
+        "label": "거래비용 0.3%",
+        "transactionCostRate": 0.003,
+        "annualDragRate": 0,
+        "hrpCagr": 0.0263,
+        "benchmarkCagr": 0.3062
+      },
+      {
+        "label": "연간 비용·세금 차감 가정 0.5%",
+        "transactionCostRate": 0.001,
+        "annualDragRate": 0.005,
+        "hrpCagr": 0.0215,
+        "benchmarkCagr": 0.3004
+      },
+      {
+        "label": "연간 비용·세금 차감 가정 1.0%",
+        "transactionCostRate": 0.001,
+        "annualDragRate": 0.01,
+        "hrpCagr": 0.0164,
+        "benchmarkCagr": 0.2939
+      }
+    ]
+  },
+  "stress": {
+    "2008": "비교 불가: 공통 ETF 가격 이력 없음",
+    "2020": "비교 불가: 공통 ETF 가격 이력 없음",
+    "2022": {
+      "period": "2022-02~2022-12",
+      "동일가중": -0.0487,
+      "주식 60·채권 40": -0.0752,
+      "분산 기준": -0.0317,
+      "MVO·Ledoit-Wolf": -0.0481,
+      "위험균형": -0.0304,
+      "HRP": -0.0167,
+      "Black-Litterman": -0.0658
+    }
+  },
+  "limitations": [
+    "과거 성과는 미래 성과를 보장하지 않음",
+    "짧은 공통 이력 때문에 2008·2020 전체 조합 검증 불가",
+    "시세 자료의 수정·분배금 처리와 한국 계좌별 과세는 별도 검증 필요",
+    "Black-Litterman 전망은 고객 의견이 아닌 최근 12개월 가격 추세를 이용한 실험값"
+  ]
+}

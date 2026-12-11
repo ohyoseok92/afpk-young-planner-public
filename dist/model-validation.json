@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-27T07:17:29.344654+00:00",
+  "kind": "현재 고정비중에 과거 자산군 대체자료의 충격을 적용한 참고 실험",
+  "marketSnapshotSha256": "1612e7bbf0d716372bfeb01c95387b8c595207c02bc4843976a30de4f9607dbc",
+  "sample": {
+    "worldBankSha256": "ea1c350827878ea3bbe30e3cda16a13fd3bd5b409b8458940dc94a36b5a33154",
+    "returnSha256": "7f93981a1f62c7998de539694d7368e744fa9da40e42b0a0cc13053f6e7ad6ae",
+    "first": "2008-01",
+    "last": "2022-12",
+    "months": 180
+  },
+  "proxyMap": [
+    {
+      "asset": "KODEX 200",
+      "proxy": "OECD 한국 월별 주가 지수",
+      "series": "SPASTT01KRM661N",
+      "url": "https://fred.stlouisfed.org/series/SPASTT01KRM661N"
+    },
+    {
+      "asset": "KODEX 미국S&P500",
+      "proxy": "Nasdaq Composite 월평균 × 월평균 원·달러 환율",
+      "series": "NASDAQCOM × EXKOUS",
+      "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+    },
+    {
+      "asset": "KODEX 국고채3년",
+      "proxy": "한국 10년 국채 금리로 추정한 듀레이션 2.7년 채권",
+      "series": "IRLTLT01KRM156N",
+      "url": "https://fred.stlouisfed.org/series/IRLTLT01KRM156N"
+    },
+    {
+      "asset": "ACE KRX금현물",
+      "proxy": "세계은행 금 월평균 USD 가격 × 월평균 원·달러 환율",
+      "series": "World Bank Gold × EXKOUS",
+      "url": "https://www.worldbank.org/en/research/commodity-markets"
+    }
+  ],
+  "additionalSources": [
+    {
+      "name": "미 연방준비제도 원·달러 월평균",
+      "url": "https://fred.stlouisfed.org/series/EXKOUS"
+    }
+  ],
+  "assumptions": {
+    "bondDurationYears": 2.7,
+    "weightsRebalanced": false,
+    "dividends": "주가 지수에 배당 미포함",
+    "fx": "월평균 원·달러 환율로 환산",
+    "costsAndTaxes": "미반영"
+  },
+  "stress": [
+    {
+      "label": "2008 금융위기",
+      "first": "2008-01",
+      "last": "2008-12",
+      "months": 12,
+      "portfolios": {
+        "현재 HRP 고정비중": {
+          "return": 0.0823,
+          "maxDrawdown": -0.0085,
+          "worstMonth": -0.0066
+        },
+        "주식 60·채권 40 고정비중": {
+          "return": -0.1386,
+          "maxDrawdown": -0.1595,
+          "worstMonth": -0.0578
+        }
+      }
+    },
+    {
+      "label": "2020 코로나 초기 충격",
+      "first": "2020-02",
+      "last": "2020-04",
+      "months": 3,
+      "portfolios": {
+        "현재 HRP 고정비중": {
+          "return": 0.0074,
+          "maxDrawdown": -0.0023,
+          "worstMonth": -0.0023
+        },
+        "주식 60·채권 40 고정비중": {
+          "return": -0.0624,
+          "maxDrawdown": -0.0995,
+          "worstMonth": -0.0995
+        }
+      }
+    },
+    {
+      "label": "2022 금리 상승기",
+      "first": "2022-01",
+      "last": "2022-12",
+      "months": 12,
+      "portfolios": {
+        "현재 HRP 고정비중": {
+          "return": -0.01,
+          "maxDrawdown": -0.0323,
+          "worstMonth": -0.0132
+        },
+        "주식 60·채권 40 고정비중": {
+          "return": -0.1357,
+          "maxDrawdown": -0.1363,
+          "worstMonth": -0.0344
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "현재 ETF의 과거 성과 또는 당시 투자 가능했던 포트폴리오의 백테스트가 아님",
+    "한국 주가·미국 Nasdaq·금은 월평균 가격이라 월말 종가보다 충격이 완만할 수 있음",
+    "국내 3년 국채 ETF를 10년 금리 변화와 가정 듀레이션으로 근사함",
+    "배당·거래비용·세금과 실제 ETF 추적오차를 반영하지 않음"
+  ]
+}

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="나의 조건과 목표를 입력하고, 생애 자금 흐름을 확인하는 영플래너">
+  <title>영플래너 | 제도와 근거</title>
+  <link rel="stylesheet" href="./product.css?v=20261113a">
+  <script src="./policy-catalog.js?v=20261027a" defer></script>
+  <script src="./policy-evidence.js?v=20261101c" defer></script>
+  <script src="./goal-value.js?v=20261107a" defer></script>
+  <script src="./app.js?v=20261114b" defer></script>
+
+</head>
+<body data-page="sources">
+  <a class="skip-link" href="#main">본문으로 바로가기</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./index.html" aria-label="영플래너 홈"><span class="brand-mark" aria-hidden="true"></span><span>영플래너</span></a>
+      <nav class="main-nav" aria-label="주요 메뉴"><a href="./plan.html">계획 만들기</a><a href="./results.html">결과 보기</a><a href="./sources.html">제도와 근거</a></nav>
+      <a class="header-cta" href="./plan.html">계획 시작하기 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="overline">영플래너 · 생애 재무계획</p>
+          <h1>목표가 겹치는 시기,<br>내 돈으로 가능할까요?</h1>
+          <p class="hero-description">지금의 소득과 자산, 앞으로 필요한 돈을 입력해 보세요. 목표마다 얼마를 준비할 수 있는지 보고, 선택의 순서를 정할 수 있습니다.</p>
+          <div class="hero-actions"><a class="button button-primary" id="home-primary-action" href="./plan.html">내 계획 시작하기 <span aria-hidden="true">→</span></a><a class="home-text-link" href="./plan.html?demo=1">샘플 계획 체험하기</a></div>
+          <p class="hero-footnote">가입 없이 시작할 수 있습니다. 입력한 내용은 현재 브라우저 탭에만 남습니다.</p>
+        </div>
+        <div class="home-intro" id="home-intro"><span class="home-intro-label">계획은 이렇게 만듭니다</span><ol><li><span>01</span><div><strong>현재 상황 입력</strong><small>가구, 자산·부채, 월 소득과 지출</small></div></li><li><span>02</span><div><strong>앞으로의 목표 설정</strong><small>필요한 금액과 시점, 생활 변화</small></div></li><li><span>03</span><div><strong>결과 확인</strong><small>목표별 부족액과 자금 흐름</small></div></li><li><span>04</span><div><strong>보고서 저장</strong><small>입력값과 계산 가정을 담은 PDF</small></div></li></ol></div>
+        <div class="hero-preview" id="hero-saved" aria-label="완료한 계획의 미리보기" hidden>
+          <div class="preview-top"><span id="hero-preview-label">완료한 계획</span><span id="hero-period">계획 시작월</span></div>
+          <div class="preview-body"><div class="preview-balance"><small id="hero-primary-label">가장 가까운 목표</small><strong id="hero-surplus">—</strong><span id="hero-secondary">목표 결과가 여기에 표시됩니다.</span></div><div class="preview-chart"><div class="preview-chart-head"><strong>목표일까지의 자금 흐름</strong><span>단위 · 만원</span></div><div class="preview-line" aria-hidden="true"><svg id="hero-line" viewBox="0 0 520 132" preserveAspectRatio="none"></svg></div></div></div>
+          <div class="preview-milestones" id="hero-goals"></div><a class="saved-result-link" href="./results.html">전체 결과 보기 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="home-details" aria-label="영플래너에서 확인할 수 있는 것"><div class="section-wrap"><div class="home-section-heading"><span>영플래너에서 보는 것</span><h2>먼저 돈의 흐름을 살펴보세요.</h2></div><div class="home-benefits"><article><span>현금흐름</span><h3>매달 남는 돈</h3><p>소득에서 생활비와 부채 상환액을 빼고, 앞으로 쓸 수 있는 돈을 계산합니다.</p></article><article><span>목표 전망</span><h3>필요한 달의 부족액</h3><p>결혼, 주거, 출산처럼 시점이 겹치는 목표를 월별 자금 흐름에 놓고 비교합니다.</p></article><article><span>재무 진단</span><h3>다음에 확인할 일</h3><p>비상자금과 보장·노후 입력을 정리하고, 검토할 순서를 보고서에 담습니다.</p></article></div><div class="home-bottom-cta"><div><strong>현재 숫자부터 적어 보세요.</strong><p>처음에는 가구 정보와 월 소득만 입력하면 됩니다.</p></div><a class="button button-outline" href="./plan.html">계획 만들기 <span aria-hidden="true">→</span></a></div></div></section>
+
+    <section class="planner section-wrap" id="planner">
+      <div class="section-intro"><span class="page-kicker">내 재무계획 만들기</span><h1>현재 상황부터 시작하세요</h1><p>가구 정보, 자산과 부채, 월 지출, 목표를 차례로 입력합니다. 마지막에 결과를 만들기 전까지는 보고서가 표시되지 않습니다.</p></div>
+      <div class="planner-tools"><p id="planner-status">새 계획입니다. 가구 정보를 입력한 뒤 다음 단계로 이동하세요.</p><div><button class="plain-button" id="example-button" type="button">샘플 계획 불러오기</button><button class="plain-button" id="reset-button" type="button">입력 초기화</button></div></div>
+      <div id="plan-validation" class="validation" aria-live="polite" hidden></div>
+      <div class="planner-workspace"><nav class="step-nav" aria-label="입력 단계"><button type="button" data-step-target="household" aria-current="step"><span>01</span>가구</button><button type="button" data-step-target="assets"><span>02</span>자산과 부채</button><button type="button" data-step-target="cashflow"><span>03</span>매달의 흐름</button><button type="button" data-step-target="goals"><span>04</span>목표와 변화</button></nav>
+      <div class="form-steps">
+        <section class="form-step is-active" id="step-household">
+          <div class="step-aside"><span>01</span><h3>누구의 계획인가요?</h3><p>구성원과 가구 상황을 먼저 적습니다. 소득은 계산에 쓰고, 나이·지역 등은 나중에 관련 제도를 찾는 기준이 됩니다.</p></div>
+          <div class="step-content">
+            <h4>가구 구성원</h4><div id="members" class="dynamic-list"></div><button class="add-button" id="add-member" type="button">+ 구성원 추가</button>
+            <div class="field-grid">
+              <label>거주 지역 <input id="region" type="text" maxlength="40" placeholder="예: 서울"></label>
+              <label>계산 시작월 <input id="startMonth" type="month"></label>
+              <label>가구 형태<select id="householdType"><option value="">선택해 주세요</option><option value="single">1인 가구</option><option value="couple">2인 가구</option><option value="family">자녀가 있는 가구</option><option value="other">그 외</option></select></label>
+              <label>혼인 상태<select id="maritalStatus"><option value="">선택해 주세요</option><option value="single">미혼</option><option value="planned">결혼 예정</option><option value="married">기혼</option><option value="other">기타</option></select></label>
+              <label>주거 형태<select id="housingStatus"><option value="">선택해 주세요</option><option value="rent">월세</option><option value="lease">전세</option><option value="owned">자가</option><option value="other">기타</option></select></label>
+              <label>자녀 수 <small>명</small><input id="childrenCount" type="number" min="0" max="20" step="1"></label>
+              <label>가구 연 세전소득 <small>만원 · 선택</small><input id="annualGross" type="number" min="0" max="1000000" step="100" placeholder="정책·통계 비교용"></label>
+              <label>투자성향<select id="riskProfile"><option value="unknown">미입력</option><option value="conservative">안정형</option><option value="balanced">중립형</option><option value="growth">적극형</option></select></label>
+            </div>
+          </div>
+        </section>
+
+        <section class="form-step" id="step-assets">
+          <div class="step-aside"><span>02</span><h3>지금 얼마를 갖고 있나요?</h3><p>목표에 바로 쓸 수 있는 현금·투자자산과 보증금·연금처럼 따로 보아야 할 자산을 나눠 적습니다.</p></div>
+          <div class="step-content">
+            <h4>자산과 부채</h4>
+            <div class="field-grid">
+              <label>현금·예적금 <small>만원</small><input id="cash" type="number" min="0" max="1000000" step="100"></label>
+              <label>사용 가능한 투자자산 <small>만원</small><input id="investments" type="number" min="0" max="1000000" step="100"></label>
+              <label>현재 주거 보증금 <small>만원</small><input id="currentDeposit" type="number" min="0" max="1000000" step="100"></label>
+              <label>연금·청약 등 별도 자산 <small>만원</small><input id="pension" type="number" min="0" max="1000000" step="100"></label>
+              <label>부동산·차량 등 기타 자산 <small>만원</small><input id="otherAssets" type="number" min="0" max="1000000" step="100"></label>
+              <label>현재 부채 잔액 <small>만원</small><input id="debt" type="number" min="0" max="1000000" step="100"></label>
+              <label>기존 부채 연이율 <small>%</small><input id="debtRate" type="number" min="0" max="50" step="0.1"></label>
+            </div>
+            <div class="entry-total"><span>현재 순자산</span><strong id="asset-net">—</strong></div>
+            <p class="field-hint">자산이나 부채 중 한 항목은 직접 입력해 주세요. 없는 경우 0을 입력할 수 있습니다. 비워 둔 나머지 항목은 0으로 계산합니다.</p>
+            <div class="content-divider"></div>
+            <h4>위험 대비 현황</h4><p class="field-hint top-hint">보장 내용은 가입 서류를 보고 적어 주세요. 보험료만으로 보장 범위를 판단하지 않습니다.</p>
+            <div class="field-grid">
+              <label>사망보장금 합계 <small>만원 · 선택</small><input id="lifeCoverage" type="number" min="0" max="1000000" step="100" placeholder="가입 내역 확인 후 입력"></label>
+              <label>실손의료보험 가입 여부<select id="medicalCoverage"><option value="unknown">확인하지 않음</option><option value="yes">가입</option><option value="no">미가입</option></select></label>
+            </div>
+          </div>
+        </section>
+
+        <section class="form-step" id="step-cashflow">
+          <div class="step-aside"><span>03</span><h3>한 달에 얼마가 남나요?</h3><p>지출을 큰 항목으로 나누면 어떤 선택이 목표 시점을 바꾸는지 확인하기 쉽습니다.</p><a class="aside-link" href="./results.html#benchmarks-section">공식 평균 살펴보기 ↗</a></div>
+          <div class="step-content">
+            <h4>매달의 지출과 투자</h4>
+            <div class="field-grid">
+              <label>주거비 <small>만원/월</small><input id="housingExpense" type="number" min="0" max="100000" step="10"></label>
+              <label>식비·생활비 <small>만원/월</small><input id="foodExpense" type="number" min="0" max="100000" step="10"></label>
+              <label>교통비 <small>만원/월</small><input id="transportExpense" type="number" min="0" max="100000" step="10"></label>
+              <label>보험료 <small>만원/월</small><input id="insuranceExpense" type="number" min="0" max="100000" step="10"></label>
+              <label>교육비 <small>만원/월</small><input id="educationExpense" type="number" min="0" max="100000" step="10"></label>
+              <label>양육비 <small>만원/월</small><input id="childcareExpense" type="number" min="0" max="100000" step="10"></label>
+              <label>기타 고정지출 <small>만원/월</small><input id="otherFixed" type="number" min="0" max="100000" step="10"></label>
+              <label>기타 변동지출 <small>만원/월</small><input id="variable" type="number" min="0" max="100000" step="10"></label>
+              <label>월 부채 원금 상환 가정 <small>만원</small><input id="debtPayment" type="number" min="0" max="100000" step="5"></label>
+              <label>월 저축 이체 <small>만원 · 현금·예적금</small><input id="monthlySavings" type="number" min="0" max="100000" step="5"></label>
+              <label>월 투자 이체 <small>만원</small><input id="monthlyInvestment" type="number" min="0" max="100000" step="5"></label>
+              <label>연 투자수익률 가정 <small>%</small><input id="annualReturn" type="number" min="-50" max="50" step="0.1" placeholder="직접 입력"></label>
+            </div>
+            <div class="entry-total"><span>월 생활지출</span><strong id="flow-expense">—</strong><span>계획상 저축·투자 후 현금 잉여</span><strong id="flow-surplus">—</strong></div>
+            <p class="field-hint">월 저축은 현금·예적금에 남고 투자 이체는 투자자산으로 옮깁니다. 두 금액은 생활지출과 별도로 현금 잉여에서 빠집니다. 투자자산이 있다면 연 수익률 가정을 직접 입력해 주세요. 0%도 선택할 수 있으며, 수익률은 예측값이 아닙니다.</p>
+            <div class="content-divider"></div>
+            <h4>비상자금과 노후</h4><p class="field-hint top-hint">보고서의 준비 수준을 계산하는 데 쓰며, 아래 노후 참고액은 월별 자금 흐름에 자동 차감하지 않습니다.</p>
+            <div class="field-grid">
+              <label>비상자금 목표 기간 <small>개월</small><input id="emergencyMonths" type="number" min="1" max="24" step="1" value="3"></label>
+              <label>은퇴 예정 나이 <small>세</small><input id="retirementAge" type="number" min="40" max="100" step="1" value="65"></label>
+              <label>은퇴 후 희망 생활비 <small>만원/월</small><input id="retirementMonthly" type="number" min="0" max="100000" step="10" value="200"></label>
+              <label>예상 공적·퇴직연금 수령액 <small>만원/월 · 선택</small><input id="expectedPensionMonthly" type="number" min="0" max="100000" step="10" placeholder="확인하지 않았으면 비워 두세요"></label>
+              <label>은퇴 후 계획 기간 <small>년</small><input id="retirementYears" type="number" min="1" max="60" step="1" value="25"></label>
+            </div>
+          </div>
+        </section>
+
+        <section class="form-step" id="step-goals">
+          <div class="step-aside"><span>04</span><h3>언제, 무엇이 필요한가요?</h3><p>필요한 돈과 시점을 목표별로 적어 주세요. 이직·휴직·이사처럼 흐름이 바뀌는 일도 함께 반영할 수 있습니다.</p></div>
+          <div class="step-content">
+            <h4>재무목표</h4><p class="field-hint top-hint">목표를 한 개 이상 추가해 주세요. 지금의 구매력으로 금액을 적으면 입력한 물가율로 목표월 필요액을 계산합니다.</p>
+            <div class="field-grid"><label>목표 물가상승률 가정 <small>연 %</small><input id="inflationRate" type="number" min="-10" max="30" step="0.1" value="0"></label></div><p class="field-hint">0%이면 입력액과 목표월 필요액이 같습니다. 물가율은 예측값이 아닌 계획 가정입니다.</p>
+            <div id="goals" class="dynamic-list"></div><button class="add-button" id="add-goal" type="button">+ 목표 추가</button>
+            <div class="content-divider"></div>
+            <h4>예상되는 생활 변화</h4><p class="field-hint top-hint">지원금은 공식 원문에서 조건·금액을 확인한 뒤 소득 변화로 입력하세요.</p>
+            <div id="events" class="dynamic-list"></div><div class="add-row"><button class="add-button" id="add-flow-event" type="button">+ 소득·지출 변화</button><button class="add-button" id="add-move-event" type="button">+ 이사·보증금 변화</button></div>
+          </div>
+        </section>
+      </div></div>
+      <div class="planner-end"><span id="step-progress">1 / 4 · 가구</span><div><button class="button button-outline" id="step-prev" type="button" disabled>이전</button><button class="button button-primary" id="step-next" type="button">다음 단계 <span aria-hidden="true">→</span></button><a class="button button-primary" id="step-result" href="./results.html" hidden>분석 결과 만들기 <span aria-hidden="true">→</span></a></div></div>
+    </section>
+
+    <section class="results-section" id="results">
+      <div class="section-wrap">
+        <div class="section-intro"><span class="page-kicker">내 계획 분석</span><h1>결과 보기</h1><p>목표일의 자금과 월별 흐름을 확인하세요.</p></div>
+        <div class="empty-state" id="results-empty" hidden><h2>아직 완성한 계획이 없습니다.</h2><p>입력 화면의 마지막 단계에서 ‘분석 결과 만들기’를 누르면 목표 전망과 보고서가 표시됩니다.</p><a class="button button-primary" href="./plan.html">계획 이어서 만들기 <span aria-hidden="true">→</span></a></div>
+        <div id="results-content">
+        <div class="results-top"><div><span class="live-dot"></span><span id="result-mode">입력값 기준 계산</span></div><span id="result-period">계산 중</span></div>
+        <p id="case-source-note" class="case-source-note" hidden>샘플은 기능을 체험하기 위한 가상 입력입니다. 자신의 계획을 보려면 입력값을 수정하고 결과를 다시 만들어 주세요.</p>
+        <div id="validation" class="validation" hidden></div>
+        <div class="result-lead"><p id="result-narrative" aria-live="polite">가장 가까운 목표의 결과가 여기에 나타납니다.</p><div><span>계획 종료 시 가용 자금</span><strong id="metric-final">—</strong><small>현금 + 사용 가능한 투자자산</small></div></div>
+        <div class="summary-grid">
+          <div class="summary-item"><span>현재 순자산</span><strong id="metric-net">—</strong><small>자산 − 부채</small></div>
+          <div class="summary-item"><span>계획상 저축·투자 후 현금 잉여</span><strong id="metric-surplus">—</strong><small>소득 − 생활지출 − 상환·이자 − 정기 이체</small></div>
+          <div class="summary-item"><span>목표 충족</span><strong id="metric-goals">—</strong><small>목표일의 자금 기준</small></div>
+        </div>
+        <div class="result-actions"><a class="plain-button" href="./plan.html">입력 수정하기 ↗</a><div><button id="download-report" class="button button-dark" type="button" disabled>PDF 준비 중...</button><button id="download-data" class="button button-outline" type="button">입력·계산값 저장 <span aria-hidden="true">↗</span></button><p id="report-download-status" role="status" aria-live="polite"></p></div></div>
+        <div class="result-tabs" role="tablist" aria-label="결과 상세 보기"><button type="button" id="tab-timeline" role="tab" data-result-tab="timeline" aria-controls="timeline" aria-selected="true">자금 흐름</button><button type="button" id="tab-diagnosis" role="tab" data-result-tab="diagnosis" aria-controls="diagnosis-view" aria-selected="false">재무 진단</button><button type="button" id="tab-goals" role="tab" data-result-tab="goals" aria-controls="goals-view" aria-selected="false">목표별 점검</button><button type="button" id="tab-research" role="tab" data-result-tab="research" aria-controls="research-view" aria-selected="false">투자·확률 실험</button><button type="button" id="tab-benchmarks" role="tab" data-result-tab="benchmarks" aria-controls="benchmarks-section" aria-selected="false">공식 통계</button></div>
+        <div class="chart-section result-view is-active" id="timeline" role="tabpanel" aria-labelledby="tab-timeline" data-result-view="timeline"><div class="content-head"><div><h3>시간에 따른 가용 자금</h3><p>목표와 생활 변화가 일어나는 달을 함께 표시했습니다.</p></div><span>단위 · 만원</span></div><div id="chart" class="chart" role="img" aria-label="월별 가용 자금 그래프"></div><div class="chart-legend"><span><i class="legend-line"></i>가용 자금</span><span><i class="legend-event"></i>목표·사건</span></div></div>
+        <div class="diagnosis-view result-view" id="diagnosis-view" role="tabpanel" aria-labelledby="tab-diagnosis" data-result-view="diagnosis"><div class="content-head"><div><h3>현재 재무상태 진단</h3><p>수입의 사용처, 자산 구성, 비상자금과 노후 준비를 입력값으로 계산했습니다.</p></div></div><div id="diagnosis-content"></div></div>
+        <div class="goal-results result-view" id="goals-view" role="tabpanel" aria-labelledby="tab-goals" data-result-view="goals"><div class="content-head"><div><h3>목표별 점검</h3><p>각 목표가 필요한 달에 사용할 수 있는 자금과 비교합니다.</p></div></div><div id="goal-results"></div></div>
+        <div class="research-view result-view" id="research-view" role="tabpanel" aria-labelledby="tab-research" data-result-view="research"><div class="content-head"><div><h3>투자·확률 실험</h3><p>목표 자산의 달성 확률과 주택 매입 조건을 비교한 뒤 ETF 가격 분석도 살펴보세요. 위의 자금 흐름 결과와 구분해서 보세요.</p></div></div><div id="team-simulation-content"></div><div id="research-content"><p>시장 자료를 불러오는 중입니다.</p></div></div>
+        <div class="benchmark-block result-view" id="benchmarks-section" role="tabpanel" aria-labelledby="tab-benchmarks" data-result-view="benchmarks"><div class="content-head"><div><h3>공식 통계 참고값</h3><p>평균은 내 계획의 적정성을 판정하는 기준이 아닙니다. 모집단·시점·금액 범위를 함께 확인하세요.</p></div></div><div id="benchmarks" class="benchmark-grid"></div></div>
+        <p class="results-footnote">목표금액에는 입력한 물가 가정만 반영합니다. 생활비 물가·세금·투자손실·대출 심사·정책 수급 자격은 자동 계산하지 않습니다. 실제 계약과 신청 전에는 관련 자료를 확인해 주세요.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="policy-section" id="policy"><div class="section-wrap">
+      <div class="section-intro"><span class="page-kicker">공식 자료</span><h1>제도와 근거</h1><p>정책의 자격과 금액은 시행 시점에 따라 달라집니다. 공식 원문을 함께 확인하세요.</p></div>
+      <div class="policy-layout"><div class="policy-side"><h3>찾아볼 분야</h3><div class="filter-row" id="policy-filters" aria-label="정책 분야 선택"></div><p>필터를 선택하면 관련 공식 자료가 표시됩니다.</p></div><div class="policy-grid" id="policy-grid"></div></div>
+      <p class="policy-note">정책 카드는 자료를 찾는 출발점이며 자동 자격 판정 결과가 아닙니다.</p>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="section-wrap"><div class="footer-main"><div class="footer-brand"><a class="brand" href="./index.html" aria-label="영플래너 홈"><span class="brand-mark" aria-hidden="true"></span><span>영플래너</span></a><p>지금의 돈과 앞으로의 목표를<br>한눈에 살펴보세요.</p></div><nav class="footer-nav" aria-label="하단 메뉴"><div><strong>계획</strong><a href="./plan.html">계획 만들기</a><a href="./plan.html?demo=1">샘플 계획</a></div><div><strong>분석</strong><a href="./results.html">결과 보기</a><a href="./results.html#benchmarks-section">공식 통계</a></div><div><strong>자료</strong><a href="./sources.html">제도와 근거</a><a href="./sources.html#policy-filters">분야별 자료</a></div></nav></div><div class="footer-bottom"><p>영플래너는 입력한 값으로 재무계획을 살펴보는 도구입니다. 금융상품 가입이나 정책 수급 자격을 판정하지 않습니다.</p><a href="#main">맨 위로</a></div></div></footer>
+  <button class="chat-launcher" id="chat-launcher" type="button" aria-label="플래너 도우미 열기" aria-expanded="false" aria-controls="chat-panel"><span class="chat-sparkle">?</span><span>도움이 필요하세요?</span></button>
+  <aside class="chat-panel" id="chat-panel" role="dialog" aria-label="플래너 도우미" aria-modal="false" hidden><div class="chat-header"><div><span class="chat-avatar">?</span><div><strong>플래너 도우미</strong><small>현재 결과·공식 자료 안내</small></div></div><button type="button" id="chat-close" aria-label="닫기">×</button></div><div class="chat-messages" id="chat-messages" aria-live="polite"><div class="message assistant">계산 결과와 정책 자료를 함께 살펴볼게요. 정책 답변은 확인한 공식 원문을 바탕으로 안내합니다.</div></div><div class="chat-prompts"><button type="button" data-question="현재 결과 요약">현재 결과 요약</button><button type="button" data-question="목표별 부족액">목표별 부족액</button><button type="button" data-question="정책 자료">정책 자료</button></div><label class="chat-ai-consent"><input type="checkbox" id="chat-ai-optin"><span>재무 질문에 AI 설명 사용<small>질문과 요약 수치를 AI로 전송합니다. 이름·연락처는 입력하지 마세요.</small></span></label><form class="chat-input" id="chat-form"><label class="sr-only" for="chat-question">질문</label><input id="chat-question" autocomplete="off" placeholder="예: 목표가 부족해?"><button type="submit" aria-label="질문 보내기">↗</button></form></aside>
+</body>
+</html>

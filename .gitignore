@@ -1,0 +1,13 @@
+data/raw/
+*.pyc
+__pycache__/
+*.tar
+node_modules/
+.venv/
+tmp/
+.wrangler/
+.dev.vars*
+.env*
+
+!.dev.vars.example
+!.env.example

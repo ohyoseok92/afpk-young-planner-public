@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "afpk-young-planner-public",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-10-27",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true
+  },
+  "ai": { "binding": "AI" },
+  "ratelimits": [
+    { "name": "CHAT_RATE_LIMIT", "namespace_id": "92801", "simple": { "limit": 6, "period": 60 } },
+    { "name": "CHAT_GLOBAL_LIMIT", "namespace_id": "92802", "simple": { "limit": 100, "period": 60 } }
+  ],
+  "assets": {
+    "directory": "dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  }
+}
